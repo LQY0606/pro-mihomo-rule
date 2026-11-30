@@ -3638,7 +3638,6 @@
 +.acquitsurfspeeding.com
 +.acqvzaqhsdmap.online
 +.acqxgk1an3.com
-+.acr-br-prd.samsungclou
 +.acrcfafzktrda.website
 +.acrdfrcfapzvn.site
 +.acrebackcharacter.com
@@ -45860,6 +45859,7 @@
 +.tx-p2p-pull.live-voip.com
 +.analytics.live.com
 +.auc-visio-telemetry.officeapps.live.com
++.auth.be.seceu4-excel-telemetry-vip.officeapps.live.com
 +.brc-visio-telemetry.officeapps.live.com
 +.c.live.com
 +.cac-visio-telemetry.officeapps.live.com
@@ -45897,7 +45897,6 @@
 +.pgteu3-excel-telemetry-vip.officeapps.live.com
 +.pgteu3-powerpoint-telemetry-vip.officeapps.live.com
 +.pgteu3-word-telemetry-vip.officeapps.live.com
-+.pgteu4-excel-telemetry-vip.officeapps.live.com
 +.pgteu4-powerpoint-telemetry-vip.officeapps.live.com
 +.pgteu4-word-telemetry-vip.officeapps.live.com
 +.pgteu5-excel-telemetry-vip.officeapps.live.com
@@ -49256,6 +49255,7 @@
 +.collector.azure.microsoft.cloud
 +.ads.microsoft.com
 +.adsdk.microsoft.com
++.advertising.microsoft.com
 +.analytics.pstnhub.microsoft.com
 +.analyticspixel.microsoft.com
 +.api.edgeoffer.microsoft.com
@@ -49749,7 +49749,6 @@
 +.app.greengurad.sec.miui.com
 +.app.miui.com
 +.au.ff.avast.sec.miui.com
-+.auth.be.sec.miui.com
 +.auth.ff.avast.sec.miui.com
 +.authbe.sec.intl.miui.com
 +.browser.miui.com
@@ -49789,6 +49788,7 @@
 +.jupiter.intl.sys.miui.com
 +.jupiter.rus.sys.miui.com
 +.jupiter.sys.miui.com
++.lega.miui.com
 +.log-abroad.avlyun.sec.miui.com
 +.logupdate.avlyun.sec.miui.com
 +.m.beehive.in.intl.miui.com
@@ -58034,6 +58034,7 @@
 +.pgsjrrnudiige.online
 +.pgsoloddwczpn.online
 +.pgssl.com
++.pgt
 +.pgtanhkemxoqn.site
 +.pgtewvykilowm.site
 +.pgubarjtdghvg.site
@@ -75184,11 +75185,11 @@
 +.ir-tracking.trafficmanager.net
 +.irreverselookuptm.trafficmanager.net
 +.ism-telemetry.trafficmanager.net
-+.legacywatson.trafficmanager.net
 +.o365diagtelemetry.trafficmanager.net
 +.office-events-data.trafficmanager.net
 +.oms-analytics.trafficmanager.net
 +.partnerfraudevents.trafficmanager.net
++.ph-micywatson.trafficmanager.net
 +.pixel-sync.trafficmanager.net
 +.powerpoint-telemetry.wac.trafficmanager.net
 +.ppc-excel-telemetry.wac.trafficmanager.net
@@ -84294,7 +84295,6 @@
 +.p.www.xiaomi.com
 +.package.box.xiaomi.com
 +.package.cdn.pandora.xiaomi.com
-+.ph-miuilog.sms.intl.xiaomi.com
 +.pi.ias.xiaomi.com
 +.ppurifier.game.xiaomi.com
 +.preload.xiaomi.com
