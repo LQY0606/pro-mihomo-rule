@@ -21951,7 +21951,6 @@
 +.ye-rdx2-lgtvsdp-com.aws-prd.net
 +.za-ad-lgsmartad-com.aws-prd.net
 +.za-info-lgsmartad-com.aws-prd.net
-+.za-rdx2-lgtvsdp-com.aws-prd.net
 +.zm-ad-lgsmartad-com.aws-prd.net
 +.zm-info-lgsmartad-com.aws-prd.net
 +.zm-rdx2-lgtvsdp-com.aws-prd.net
@@ -117141,6 +117140,7 @@
 +.metrics.mwrf.com
 +.smetrics.mwrf.com
 +.mwrgi.com
++.mws-prd.net
 +.mwsgvnkhfrlah.space
 +.mwsmtyhvbdsbg.space
 +.mwstats.net
@@ -197545,6 +197545,7 @@
 +.3i1lkzrgvb5w53k.z9ky5o9j4o3b1j151x7.cyou
 +.z9o0rgee8.com
 +.z9sab7vr0b.com
++.za-rdx2-lgtvsdp-com.a
 +.signals.za-zu.com
 +.linaromney.za.com
 +.za5.net
