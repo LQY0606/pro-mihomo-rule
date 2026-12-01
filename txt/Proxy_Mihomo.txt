@@ -1103,6 +1103,7 @@
 +.aliaswavefront.com
 +.alibabacloud.com
 +.alibabacloud.com.hk
++.alibabacloudsso.com
 +.alicloud.com
 +.aliengu.com
 +.alienware.biz
@@ -5413,6 +5414,7 @@
 +.dert.online
 +.dert.site
 +.dert.tech
++.des.com
 +.desertbmw.com
 +.design-ledrev.com
 +.design-ledrevolution.com
@@ -5957,7 +5959,6 @@
 +.dropboxusercontent.com
 +.droplr.com
 +.drpc.org
-+.drsunacademy.com
 +.drtuber.com
 +.drunk6.com
 +.drunkenstepfather.com
@@ -7075,6 +7076,7 @@
 +.falundafa-sacramento.org
 +.falundafa.org
 +.falundafaindia.org
++.falundafam
 +.falundafamuseum.org
 +.falungong.club
 +.falunhr.org
@@ -8752,7 +8754,7 @@
 +.gogotunnel.com
 +.gohentai.net
 +.goicq.org
-+.gokbayrak.com
++.gokbayraernhard.org
 +.golang.com
 +.golang.net
 +.golang.org
@@ -9163,6 +9165,7 @@
 +.harpercollinsadvantage.com
 +.harpercollinschristian.com
 +.harpercollinsspeakersbureau.com
++.harser.com
 +.harunyahya.com
 +.hashflow.com
 +.hashicorp.com
@@ -9596,7 +9599,6 @@
 +.hkgreenradio.org
 +.hkheadline.com
 +.hkhkhk.com
-+.hkhrc.org.hk
 +.hkhrm.org.hk
 +.hkjc.com
 +.hkjp.org
@@ -11562,6 +11564,7 @@
 +.khangar.net
 +.khatrimaza.org
 +.khotruyentranhx.com
++.khrc.org.hk
 +.ki
 +.kia
 +.kichiku-doujinko.com
@@ -16229,6 +16232,7 @@
 +.ptt.cc
 +.ptt2.cc
 +.ptt3.cc
++.pttgame.co+.drsunacademy.com
 +.pttgame.com
 +.pttvan.org
 +.ptwxz.com
@@ -17908,6 +17912,7 @@
 +.slideshare.com
 +.slideshare.net
 +.slidesharecdn.com
++.sliindia.org
 +.sling
 +.sling.com
 +.slinginternational.com
@@ -20057,6 +20062,7 @@
 +.urlborg.com
 +.urlgalleries.net
 +.urlparser.com
++.urlpk.com
 +.urukawa.com
 +.us
 +.usa-beatsbydreheadphonesonsale.net
