@@ -574,10 +574,8 @@
 +.a0pple.net
 +.a1av.xyz
 +.a2z.com
-+.a4e8s8k3.map2.ssl.hwcdn.net
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -5259,7 +5257,6 @@
 +.dataframeworks.com
 +.datalabour.com
 +.dataliberation.org
-+.datarouter.apps.netherrealm.com
 +.datasheets360.com
 +.datawav.club
 +.date2night.xyz
@@ -5414,7 +5411,6 @@
 +.dert.online
 +.dert.site
 +.dert.tech
-+.des.com
 +.desertbmw.com
 +.design-ledrev.com
 +.design-ledrevolution.com
@@ -5959,6 +5955,7 @@
 +.dropboxusercontent.com
 +.droplr.com
 +.drpc.org
++.drsunacademy.com
 +.drtuber.com
 +.drunk6.com
 +.drunkenstepfather.com
@@ -6783,7 +6780,6 @@
 +.f1.com
 +.f1tv.com
 +.f2pool.com
-+.f3b7q2p3.ssl.hwcdn.net
 +.f5pf.com
 +.f6.security
 +.f6988.com
@@ -7076,7 +7072,6 @@
 +.falundafa-sacramento.org
 +.falundafa.org
 +.falundafaindia.org
-+.falundafam
 +.falundafamuseum.org
 +.falungong.club
 +.falunhr.org
@@ -8738,7 +8733,6 @@
 +.gofucker.com
 +.gofuckmenow.com
 +.gofundme.com
-+.gog-cdn-lumen.secure2.footprint.net
 +.gog-services.com
 +.gog-statics.com
 +.gog.com
@@ -8754,7 +8748,7 @@
 +.gogotunnel.com
 +.gohentai.net
 +.goicq.org
-+.gokbayraernhard.org
++.gokbayrak.com
 +.golang.com
 +.golang.net
 +.golang.org
@@ -9165,7 +9159,6 @@
 +.harpercollinsadvantage.com
 +.harpercollinschristian.com
 +.harpercollinsspeakersbureau.com
-+.harser.com
 +.harunyahya.com
 +.hashflow.com
 +.hashicorp.com
@@ -9599,6 +9592,7 @@
 +.hkgreenradio.org
 +.hkheadline.com
 +.hkhkhk.com
++.hkhrc.org.hk
 +.hkhrm.org.hk
 +.hkjc.com
 +.hkjp.org
@@ -9999,7 +9993,6 @@
 +.htlvbooks.com
 +.html5rocks.com
 +.htnewbooks.com
-+.http-intake.logs.us5.datadoghq.com
 +.httpfacebook.com
 +.https443.net
 +.https443.org
@@ -11564,7 +11557,6 @@
 +.khangar.net
 +.khatrimaza.org
 +.khotruyentranhx.com
-+.khrc.org.hk
 +.ki
 +.kia
 +.kichiku-doujinko.com
@@ -16232,7 +16224,6 @@
 +.ptt.cc
 +.ptt2.cc
 +.ptt3.cc
-+.pttgame.co+.drsunacademy.com
 +.pttgame.com
 +.pttvan.org
 +.ptwxz.com
@@ -17912,7 +17903,6 @@
 +.slideshare.com
 +.slideshare.net
 +.slidesharecdn.com
-+.sliindia.org
 +.sling
 +.sling.com
 +.slinginternational.com
@@ -19896,7 +19886,6 @@
 +.uberproxy.net
 +.ubi.com
 +.ubisoft.com
-+.ubisoft.siteintercept.qualtrics.com
 +.ubisoftconnect.com
 +.ublock.org
 +.ubncloud.com
@@ -20062,7 +20051,6 @@
 +.urlborg.com
 +.urlgalleries.net
 +.urlparser.com
-+.urlpk.com
 +.urukawa.com
 +.us
 +.usa-beatsbydreheadphonesonsale.net
