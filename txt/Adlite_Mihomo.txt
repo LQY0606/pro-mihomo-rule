@@ -33743,7 +33743,6 @@
 +.marketing.guidepoint.com
 +.marketingemea.guidepoint.com
 +.info.guideposts.org
-+.stats.guidingwallet.app
 +.guidon40hyporadius9.com
 +.guidonsfeeing.com
 +.dls.guidrr.com
@@ -35435,6 +35434,7 @@
 +.cloudconf-app-la.heytapmobile.com
 +.cloudconf-app-lb.heytapmobile.com
 +.cloudconf-app-lk.heytapmobile.com
++.cloudconf-app-lu.heytapmobile.com
 +.cloudconf-app-ly.heytapmobile.com
 +.cloudconf-app-ma.heytapmobile.com
 +.cloudconf-app-md.heytapmobile.com
@@ -55849,7 +55849,6 @@
 +.dhfs-in.oppomobile.com
 +.dhfs-th.oppomobile.com
 +.dhfs-vn.oppomobile.com
-+.dhfsf.oppomobile.com
 +.dragate-br.dc.oppomobile.com
 +.dragate-sg.dc.oppomobile.com
 +.dragate.dc.oppomobile.com
@@ -66386,6 +66385,7 @@
 +.scoldsetamins.com
 +.scoleytoat.com
 +.sconvtrk.com
++.scookies-adob
 +.scootwaxseat.com
 +.event.collector.scopely.io
 +.metrics.scopus.com
@@ -70415,6 +70415,7 @@
 +.smetrics.statnews.com
 +.statorkumyk.com
 +.statowl.com
++.stats.
 +.stats2.com
 +.stats21.com
 +.stats4all.com
