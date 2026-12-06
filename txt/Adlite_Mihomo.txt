@@ -3600,7 +3600,6 @@
 +.acquitsurfspeeding.com
 +.acqvzaqhsdmap.online
 +.acqxgk1an3.com
-+.acr-br-prd.samsungclou
 +.acrcfafzktrda.website
 +.acrdfrcfapzvn.site
 +.acrebackcharacter.com
@@ -9147,6 +9146,7 @@
 +.cm-rdx2-lgtvsdp-com.aws-prd.net
 +.cn-ad-lgsmartad-com.aws-prd.net
 +.cn-info-lgsmartad-com.aws-prd.net
++.co-ad-lgsmartad-com.aws-prd.net
 +.co-info-lgsmartad-com.aws-prd.net
 +.co-rdx2-lgtvsdp-com.aws-prd.net
 +.cr-ad-lgsmartad-com.aws-prd.net
