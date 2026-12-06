@@ -181,6 +181,7 @@
 +.05086715f4.com
 +.0511code.com
 +.s.051352.com
++.0517farexpress.com
 +.0517fd5e92.com
 +.nxw.0518g.com
 +.051ss3usg.com
@@ -660,7 +661,7 @@
 +.112.international
 +.analytics.112.press
 +.dh.1121103.xyz
-+.oss-asq-static.11222.cn
++.yunshisq-static.11222.cn
 +.gtyfup2m.112400c1199c.com
 +.1133.cc
 +.113hax.com
@@ -1507,14 +1508,14 @@
 +.a8clk.1osechi.com
 +.1ovzgs15u.com
 +.m.1p04f.cn
-+.1p5j4qb3zc.com
++.1p5j4qb3zyxrcr.com
 +.1pages.click
 +.b5x-sentry.1passwordservices.com
 +.core-sentry.1passwordservices.com
 +.sst.1passwordservices.com
 +.telemetry.1passwordservices.com
 +.web-ui-sentry.1passwordservices.com
-+.1paujqtq9.com
++.1paujqtq9.
 +.1pel.com
 +.1phads.com
 +.1phyxws373.com
@@ -3851,7 +3852,7 @@
 +.557ma7bd9.com
 +.558158.xyz
 +.559gp.com
-+.55ace.com
++.55a
 +.55eebe8585.com
 +.win.down.55kantu.com
 +.55labs.com
@@ -30304,7 +30305,7 @@
 +.bpifosgceukau.space
 +.bpigydbzlrszz.online
 +.bpirawd.com
-+.bpj9qt97jk87c6.cyou
++.bpj9qt97jk87c6.
 +.bpkeydnjfxnlr.site
 +.bplay-argentina.com
 +.bpleaaekrdvnj.site
@@ -45703,7 +45704,6 @@
 +.courtroomestablishedtrauma.com
 +.smetrics.courts.com
 +.go.courtsidekids.com
-+.wxgnes.courtsmammouth.mu
 +.analytics.courtyardcafewv.org
 +.load.sgtm.courzy.com
 +.cousinselizareproach.com
@@ -58038,6 +58038,7 @@
 +.cxense.com.edgekey.net
 +.digital-analytics.amadeus.com.edgekey.net
 +.ds-m.addthisedge.com.edgekey.net
++.dsdordeon-boot.tiktokv.com.edgekey.net
 +.edgetrksvc.ebay.com.edgekey.net
 +.eum.instana.io.edgekey.net
 +.events-dre.op.dbankcloud.com.edgekey.net
@@ -86453,6 +86454,7 @@
 +.iaczomkixcfat.website
 +.iadbsntna.com
 +.serve.iadescomplicada.site
++.iadmatvideo.nosdn
 +.iadnet.com
 +.iadnsamqheemb.space
 +.iadpush.com
@@ -94553,6 +94555,7 @@
 +.jmvoqsusinkfg.site
 +.jmvstmaabdztk.website
 +.jmwscbzgcqlaq.space
++.jmxamg.workwe
 +.jmxbozcorxrdb.space
 +.jmxlaser.com
 +.jmxsjlihpudfk.site
@@ -96530,7 +96533,7 @@
 +.cutld.kahootsfeedandpet.com
 +.kahrucmzafqan.online
 +.iatoex.kahve.com
-+.www.kaibutik.com
++.m.kaibutik.com
 +.kaifak8daili.com
 +.kaifak8denglu.com
 +.kaigaidoujin.com
@@ -104755,7 +104758,6 @@
 +.ws-p2p-pull.live-voip.com
 +.myblog-z4u5lhdbk9.live-website.com
 +.myhostingforword-aw59mg2gh6.live-website.com
-+.pgteu5-excel-telemetry-vip.officeapps.live.c
 +.analytics.live.com
 +.auc-visio-telemetry.officeapps.live.com
 +.brc-visio-telemetry.officeapps.live.com
@@ -104800,6 +104802,7 @@
 +.pgteu4-excel-telemetry-vip.officeapps.live.com
 +.pgteu4-powerpoint-telemetry-vip.officeapps.live.com
 +.pgteu4-word-telemetry-vip.officeapps.live.com
++.pgteu5-excel-telemetry-vip.officeapps.live.com
 +.pgteu5-powerpoint-telemetry-vip.officeapps.live.com
 +.pgteu5-word-telemetry-vip.officeapps.live.com
 +.pgtsg1-powerpoint-telemetry-vip.officeapps.live.com
@@ -112308,6 +112311,7 @@
 +.metosk.com
 +.metredesculic.com
 +.metreoutlet.com
++.metric.billmelater
 +.metrica-yandex.com
 +.metricfast.com
 +.metricfresh.com
@@ -132547,6 +132551,7 @@
 +.pegtopsassary.cyou
 +.pehlnisosyxpa.online
 +.pehvwzyx.com
++.pei.com
 +.peiceline.com
 +.ldqtdd.peing.net
 +.peiohvbzvtufg.online
@@ -191863,7 +191868,6 @@
 +.mobile-sentry.workvivo.com
 +.sentry.workvivo.com
 +.workwear-storage-vip.shop
-+.jmxamg.workwearexpress.com
 +.qcigth.workwearsuit.com
 +.link.workwellnessinstitute.org
 +.load.gtm.workwithdavidson.com
@@ -192138,6 +192142,7 @@
 +.v1.wphonelife.com
 +.wphwblykxoiia.online
 +.wphyikyyjobov.site
++.wpiadbd5e92.com
 +.otel.wpify.io
 +.wpis.forum
 +.wpjfcbhennmsy.website
@@ -192798,6 +192803,7 @@
 +.wwtfmeonvlazu.online
 +.wwtucxtfjczpn.site
 +.wwukvmgeutahv.website
++.www
 +.www-61677.com
 +.www-777563.com
 +.www-fb.com
@@ -192845,6 +192851,7 @@
 +.wxfdmri.xyz
 +.wxfjvunmffdio.website
 +.xzc.wxgctz.com
++.wxgnes.courtsmammout
 +.wxhbmaksealdf.online
 +.m.wxhh678.com
 +.wxhiojortldjyegtkx.bid
@@ -198436,7 +198443,6 @@
 +.yxotplbeomsyt.space
 +.yxoygmeyhpxnf.site
 +.yxppsujpuvdpe.space
-+.yxrcr.com
 +.yxrlvfirqiave.website
 +.yxrztudaxbejo.website
 +.yxrzwtveozhfv.website
@@ -198653,7 +198659,6 @@
 +.m.zabxb.com
 +.www2.zacco.com
 +.zacharryblogs.com
-+.rfdxas.zackacademy.com
 +.metrics.zacks.com
 +.zacleporis.com
 +.zacrdfmrrfvsa.space
