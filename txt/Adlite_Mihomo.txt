@@ -7821,7 +7821,6 @@
 +.xp-cdn.apple.com
 +.xp.apple.com
 +.fpb1.apple886.com
-+.applemediaservices.com
 +.applequan.com
 +.utiq.applesfera.com
 +.applesometimes.com
@@ -9498,6 +9497,7 @@
 +.ir-info-lgsmartad-com.aws-prd.net
 +.ir-rdx2-lgtvsdp-com.aws-prd.net
 +.is-ad-lgsmartad-com.aws-prd.net
++.is-info-lgsmartad-com.aws-prd.net
 +.is-rdx2-lgtvsdp-com.aws-prd.net
 +.it-ad-lgsmartad-com.aws-prd.net
 +.it-info-lgsmartad-com.aws-prd.net
@@ -16433,7 +16433,6 @@
 +.cipgvqwylbcoa.site
 +.cipqzgarguxht.online
 +.procurement.cipscomms.org
-+.pgteu5-excel-telemetry-vip.officeapps.live.ciptease.io
 +.ciqienbotnrri.site
 +.ciqtracking.com
 +.marketing.circadence.com
@@ -19572,6 +19571,7 @@
 +.innovation.communica.world
 +.communicatedsuitcompartment.com
 +.communicatefriction.com
++.marketing.communityassociationmanagement.com
 +.links.communitycarehelp.com
 +.mdws.communityfirst-cu.com
 +.hbfpvm.comolib.com
@@ -19953,7 +19953,6 @@
 +.act.convergencetraining.com
 +.marketing.convergentusa.com
 +.convergetrack.com
-+.convernet
 +.convers.link
 +.discover.conversantmedia.com
 +.conversationstruggle.com
@@ -19973,6 +19972,7 @@
 +.convertexperiments.com
 +.track.convertfox.com
 +.app.convertful.com
++.convertglobal.com
 +.tp.convertiser.com
 +.pixel.convertize.io
 +.f.convertkit.com
@@ -40528,7 +40528,6 @@
 +.marketing.iongroup.com
 +.app.learn.ioninteractive.com
 +.ionlgwcpbxhjf.site
-+.is-info-lgsmartad-com.aws-prd.ionmanagement.com
 +.iononetravoy.com
 +.metrics.ionos-group.com
 +.metrics.ionos.com
@@ -46945,6 +46944,7 @@
 +.pgteu4-excel-telemetry-vip.officeapps.live.com
 +.pgteu4-powerpoint-telemetry-vip.officeapps.live.com
 +.pgteu4-word-telemetry-vip.officeapps.live.com
++.pgteu5-excel-telemetry-vip.officeapps.live.com
 +.pgteu5-powerpoint-telemetry-vip.officeapps.live.com
 +.pgteu5-word-telemetry-vip.officeapps.live.com
 +.pgtsg1-powerpoint-telemetry-vip.officeapps.live.com
@@ -48917,7 +48917,6 @@
 +.marketgid.com
 +.markethealth.com
 +.tracking.markethero.io
-+.marketing.communityassociat
 +.marketingcloudfx.com
 +.marketing.marketinggeneral.com
 +.marketizator.com
@@ -56467,7 +56466,6 @@
 +.olywnwimds.com
 +.olzbnpdywxtrm.online
 +.olzqzehjhayam.site
-+.om
 +.tpp.om-stock.com
 +.omaaz.com
 +.marketing.omadi.com
@@ -76518,7 +76516,6 @@
 +.tqwsedyecfayh.site
 +.tqykuwbtkmboq.space
 +.tqzkpqefezztt.space
-+.tr
 +.tr-boost.com
 +.tr-bouncer.com
 +.tr-monday.xyz
@@ -77053,6 +77050,7 @@
 +.tripscheckblissful.com
 +.tripsisvellums.com
 +.tripsthorpelemonade.com
++.triptease.io
 +.triptease.net
 +.trissinted.com
 +.axp.tristatehomepage.com
@@ -77576,6 +77574,7 @@
 +.tuneupcoffee.com
 +.tungahlucite.com
 +.tunisiadoozies.click
++.get.tunity.com
 +.analy.tuniu.cn
 +.tunningcajun.com
 +.tunnl.com
