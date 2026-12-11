@@ -576,7 +576,6 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -1109,6 +1108,7 @@
 +.alienware.com
 +.alienware.hk
 +.alienware.net
++.alition.com
 +.alive-project.com
 +.aliveipc.com
 +.aliveitsm.com
@@ -13175,6 +13175,7 @@
 +.mn
 +.mnewstv.com
 +.mo
++.mo+.aaa
 +.mo.co
 +.mobatek.net
 +.mobile-icq.com
@@ -16184,7 +16185,7 @@
 +.protonstatus.com
 +.protonvpn.com
 +.protonweb.com
-+.provideocoalition.com
++.provideocod
 +.provpnaccounts.com
 +.proxfree.com
 +.proxifier.com
@@ -17041,7 +17042,7 @@
 +.s8ds5gfm.xyz
 +.s8forum.com
 +.sa
-+.saarland
++.saarlanjim.com
 +.saas-support.com
 +.saasexch.cc
 +.saasexch.co
