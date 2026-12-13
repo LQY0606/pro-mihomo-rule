@@ -576,7 +576,6 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -1485,6 +1484,7 @@
 +.aoxvpn.com
 +.aoxx69.net
 +.ap.org
++.ap000webhost.com
 +.ap0le.com
 +.apa.org
 +.apache.org
@@ -2095,6 +2095,7 @@
 +.autodeskworkshop.net
 +.autodraw.com
 +.autoesporte.com
++.autokrcom
 +.automaton-media.com
 +.automotive-cadcam.com
 +.autoru.me
@@ -2961,6 +2962,7 @@
 +.biedian.me
 +.big.one
 +.bigassporn.tv
++.bigassporn.tv.com
 +.bigbeans.solutions
 +.bigbigchannel.com.hk
 +.bigbigshop.com
@@ -4486,6 +4488,7 @@
 +.cilk.com
 +.cilk.net
 +.cindymovies.com
++.cindymovisb.com
 +.cinemax.com
 +.cinepornogratis.com
 +.cios.org
@@ -5366,12 +5369,14 @@
 +.dell.com
 +.dell.com.co
 +.dell.com.hk
++.dell.comictures.com
 +.dell.net
 +.dell.tv
 +.dellcdn.com
 +.dellcommunity.com
 +.dellcomunidade.com
 +.dellcustomerservice.com
++.dellcustomerservice.lesurveys.com
 +.delldesignsystem.com
 +.delldrivers.com
 +.dellemc.com
@@ -6151,6 +6156,7 @@
 +.eater.com
 +.ebahy.com
 +.ebalovo.com
++.ebasma.com
 +.ebatescanada.com
 +.ebay-authenticate.net
 +.ebay-confirm.com
@@ -14269,6 +14275,7 @@
 +.nikeprice.com
 +.nikeproduct.com
 +.nikepromax.com
++.nikerepolis.net
 +.nikeresponsibility.com
 +.nikereuseashoe.com
 +.nikerunner.com
@@ -17263,6 +17270,7 @@
 +.seapuff.com
 +.search.com
 +.searchgpt.com
++.searchlightpes.com
 +.searchlightpictures.com
 +.searchtruth.com
 +.searx.me
@@ -20042,6 +20050,7 @@
 +.uptodown.com
 +.upwill.org
 +.upwork.com
++.ur+.aaa
 +.ur7s.com
 +.uraban.me
 +.urasma.com
