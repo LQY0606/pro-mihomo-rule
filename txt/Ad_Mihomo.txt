@@ -5082,6 +5082,7 @@
 +.810251.com
 +.8104863542.com
 +.bpts.8111216.cn
++.42017531ea.811b27ab9f.com
 +.812346cb13.com
 +.8123a66c4a.com
 +.812f3647c3.com
@@ -10426,7 +10427,6 @@
 +.adswakeup.com
 +.adswam.com
 +.adswizz.com
-+.adsworldonesai.com
 +.adsximg.com
 +.adsxtits.com
 +.adsxtits.pro
@@ -15159,6 +15159,7 @@
 +.vaes.amazon-adsystem.amazon.com
 +.ads.eu.prod.channels.firetv.amazon.dev
 +.ads.na.prod.channels.firetv.amazon.dev
++.adserver.pubtech.amazon.dev
 +.adskit.juno.alexa.amazon.dev
 +.advertising.amazon.dev
 +.api.imdb.us-east-1.prod.mario.imdbtv.amazon.dev
@@ -20692,7 +20693,6 @@
 +.auqiggoxbmdpa.online
 +.auqot.com
 +.www.auqp.com
-+.auqqdlrzvzel
 +.auqqdlrzvzelx.site
 +.ignhl.aura.com
 +.load.gtm.auraaesthetica.com
@@ -20986,6 +20986,7 @@
 +.www2.autopartsworld.com
 +.bnc.autopass.xyz
 +.dl.autopay.eu
++.sentry.autopay.eu
 +.marketing.autopayplus.com
 +.posthog.autopilot.group
 +.capture-api.autopilotapp.com
@@ -32346,7 +32347,6 @@
 +.bumq.com
 +.m.bumrungrad1378.com
 +.bumulia.com
-+.bun
 +.bunaersam.info
 +.bunchhigher.com
 +.buncossquail.click
@@ -32368,6 +32368,7 @@
 +.bungingvangeli.com
 +.bunglersignoff.com
 +.bungosmantis.com
++.bungostasty.com
 +.bunintruder.com
 +.bunionprognosisscone.com
 +.buniqlflpcppw.site
@@ -43542,6 +43543,7 @@
 +.sst.agoratopia.com.cy
 +.sst.luxfurniture.com.cy
 +.target.pwc.com.cy
++.analytics.us.tiktok.com.e
 +.adimages.sina.com.hk
 +.adobe.miraplace.com.hk
 +.ampcid.google.com.hk
@@ -53460,7 +53462,6 @@
 +.dl-it.net
 +.stw.dl-protect.link
 +.dl-rms.com
-+.dl.one
 +.dl8.me
 +.dlads.cn
 +.dlairevoi.net
@@ -61355,6 +61356,7 @@
 +.epidemicfaithlesscoats.com
 +.epidemicoversleeppoet.com
 +.gtm.epidemicsound.com
++.epidemictuna.com
 +.epidermispushupvariable.com
 +.epidzasjhnzoi.site
 +.ed.epifaniadesigns.com
@@ -63438,7 +63440,6 @@
 +.sgtm.ex-nihilo-paris.com
 +.bxlsct.ex-shop.net
 +.ex-torrenty.org
-+.analytics.us.tiktok.com.ex.site
 +.ex1tp.com
 +.g.ex3diamond.com
 +.y.ex7ql1xjyfhmp6wk7klkv1tot6.cyou
@@ -94242,7 +94243,6 @@
 +.jfbyvpvtjdkue.online
 +.cp.jfcdns.com
 +.unjs.jfcdns.com
-+.jfdfvprfq.gaspej
 +.jfdokxkiarufi.website
 +.jfebsbgifmdfu.space
 +.jfednuvsasfyg.site
@@ -113538,7 +113538,6 @@
 +.teredo.ipv6.microsoft.com
 +.track.mp.microsoft.com
 +.track.notif.careersppe.microsoft.com
-+.tracker-static.gazetadommandsvc.microsoft.com
 +.umwatson.events.data.microsoft.com
 +.umwatsonc.events.data.microsoft.com
 +.us-teams.events.data.microsoft.com
@@ -114620,6 +114619,7 @@
 +.cdna.sec.miui.com
 +.child.sec.miui.com
 +.chong.sec.miui.com
++.cms.sec.miui.com
 +.cse.avlyun.sec.miui.com
 +.data.sec.intl.miui.com
 +.data.sec.miui.com
@@ -146344,6 +146344,7 @@
 +.analytics.refunder.com
 +.refundradar.com
 +.analytics-cdn.refurbed.com
++.analytics.refurbed.com
 +.analytics.refurbed.hr
 +.refurbishchaljjybeates.info
 +.refusalcustody.com
@@ -147321,7 +147322,6 @@
 +.respiunita.store
 +.bxayxdfey6.respona.com
 +.analytics.respondwell.health
-+.adstore.response.
 +.responsedifferencegrate.com
 +.marketing.responsepoint.com
 +.responseremainrust.com
@@ -155225,7 +155225,6 @@
 +.load.s.sentisignal.com
 +.load.s.sentisignal.live
 +.sentoravix-prime.com
-+.sentrdgesuite.net
 +.sentry-cdn.com
 +.sentry-cdn.top
 +.o209266.ingest.us.sentry.io
@@ -175454,7 +175453,6 @@
 +.bn2-ris-ap-prod-atm.trafficmanager.net
 +.bn2-ris-prod-atm.trafficmanager.net
 +.ch-asimov-leafs-events-data.trafficmanager.net
-+.cms.sec.miui.comgcp.eastus.trafficmanager.net
 +.cnzz.trafficmanager.net
 +.collection-location-livenet.trafficmanager.net
 +.collector-main.trafficmanager.net
@@ -175479,7 +175477,6 @@
 +.ir-tracking.trafficmanager.net
 +.irreverselookuptm.trafficmanager.net
 +.ism-telemetry.trafficmanager.net
-+.lalala.geenstilment-telemetry-datacore.trafficmanager.net
 +.legacywatson.trafficmanager.net
 +.noam.events.data.trafficmanager.net
 +.o365diagtelemetry.trafficmanager.net
@@ -175507,6 +175504,7 @@
 +.telemetry.eastus2.ame.arcdataservices.trafficmanager.net
 +.telemetry.westeurope.ame.arcdataservices.trafficmanager.net
 +.tm-analytics-pr.trafficmanager.net
++.tm-enrollment-telemetry-datacore.trafficmanager.net
 +.tracker.flightview.com.trafficmanager.net
 +.uks.b.prd.ags.trafficmanager.net
 +.vortex.data.trafficmanager.net
