@@ -5924,6 +5924,7 @@
 +.9z6p1shhsh.top
 +.x.9zt8hy.com
 +.show.9zwang.com
++.a
 +.solutions.a-1freeman.com
 +.a-5.info
 +.a-ads.com
@@ -10026,7 +10027,6 @@
 +.adroitswarmcultural.com
 +.adrokt.com
 +.adroll.com
-+.adrop.io
 +.www.adrotate.net
 +.adrotator.com
 +.adrsbl.io
@@ -10179,6 +10179,7 @@
 +.www.adsdone.com
 +.e.adsdsu.cn
 +.m.adsdsu.cn
++.adsdvibrateencumbrance.com
 +.www.adsedo.com
 +.adseedtech.com
 +.www.adselector.com
@@ -15159,7 +15160,6 @@
 +.vaes.amazon-adsystem.amazon.com
 +.ads.eu.prod.channels.firetv.amazon.dev
 +.ads.na.prod.channels.firetv.amazon.dev
-+.adserver.pubtech.amazon.dev
 +.adskit.juno.alexa.amazon.dev
 +.advertising.amazon.dev
 +.api.imdb.us-east-1.prod.mario.imdbtv.amazon.dev
@@ -20693,6 +20693,7 @@
 +.auqiggoxbmdpa.online
 +.auqot.com
 +.www.auqp.com
++.auqqdlrzvzel
 +.auqqdlrzvzelx.site
 +.ignhl.aura.com
 +.load.gtm.auraaesthetica.com
@@ -29530,7 +29531,7 @@
 +.t.boldtrck.fun
 +.boldwarrantmever.net
 +.umami.boletinbien.com
-+.sgtm.boletosvictoriamusic.com
++.sgtm.boletosvivoglobal.com
 +.bolgspot.com
 +.sgtm.bolha.com
 +.bolitamanly.com
@@ -32164,7 +32165,6 @@
 +.fvfcf.bugmd.com
 +.qgdgj.bugmd.com
 +.rerjk.bugmd.com
-+.rutkz.bugmd.com
 +.svmpj.bugmd.com
 +.bugmenot.site
 +.bugpizza.com
@@ -43543,7 +43543,6 @@
 +.sst.agoratopia.com.cy
 +.sst.luxfurniture.com.cy
 +.target.pwc.com.cy
-+.analytics.us.tiktok.com.e
 +.adimages.sina.com.hk
 +.adobe.miraplace.com.hk
 +.ampcid.google.com.hk
@@ -65356,6 +65355,7 @@
 +.gdjny.fatboyhair.com
 +.bdvrv.fatbraintoys.com
 +.load.sst.fatbuddhastore.com
++.fatburnact
 +.metric.fatcatalog.com
 +.fatcatrewards.com
 +.fatcatstar.com
@@ -105553,6 +105553,7 @@
 +.liyzeqeyezorg.online
 +.data.lizalimentos.com
 +.jhljn.lizapruitt.com
++.lizar
 +.lizardslaugh.com
 +.lizardvibrateencumbrance.com
 +.lizarytongues.cfd
@@ -105752,7 +105753,6 @@
 +.llsofpbwwufml.online
 +.lltckjyxgs.com
 +.lltdatotfsbea.online
-+.llthkvgomyjaf.site
 +.lltnfhzysxuin.website
 +.lltrck.com
 +.lltsbls.com
@@ -107125,7 +107125,7 @@
 +.smart62.lplnow.com
 +.smart98.lplnow.com
 +.lplrdwhryrtpg.online
-+.lplvkhrwrimjb.site
++.lplvkhrwrimjb.
 +.skbx.lpmetaldetecting.com
 +.lpmktvyhkezyr.site
 +.lpmotortest.com
@@ -107562,7 +107562,6 @@
 +.collector-ro.notino.luigisbox.com
 +.collector-se-2.notino.luigisbox.com
 +.collector-se.notino.luigisbox.com
-+.collector-si-2.notino.luigisbox.com
 +.collector-si.notino.luigisbox.com
 +.collector-sk-2.notino.luigisbox.com
 +.collector-sk.notino.luigisbox.com
@@ -151519,6 +151518,7 @@
 +.sgtm.ruthschris.com
 +.telemetry.ruthschris.com
 +.ruthsize.com
++.rutkz.b
 +.mccylg.rutlandcycling.com
 +.rutrk.org
 +.rutseasickmunch.com
@@ -153932,6 +153932,7 @@
 +.scoundrelbreakdown.com
 +.click.scour.com
 +.s.scourtinerie.com
++.scout.berg-freu
 +.scoutanalytics.net
 +.load.gtm.scoutandnimble.com
 +.str.scoutbags.com
@@ -158254,6 +158255,7 @@
 +.ga.sitandjoy.com
 +.sitaoabuser.com
 +.sitdpsxxqbfkh.site
++.site
 +.site-analyzer.com
 +.site-config.com
 +.site-kaiseki-tool.com
@@ -159638,7 +159640,9 @@
 +.sentry.smena.space
 +.smenqskfmpfxnb.bid
 +.smetn.com
++.smetri
 +.smetrics.abbott
++.smetrics.boehringer-ingelheim
 +.sentry.smf.ai
 +.smfunerbhfgpi.site
 +.adserver.smgfiles.com
@@ -172683,6 +172687,7 @@
 +.ad-instantpage-va.tiktokv.com
 +.ad-instantpage.us.tiktokv.com
 +.ad.tiktokv.com
++.comon-useast2a.tiktokv.com
 +.live-video-log16-normal-alisg.tiktokv.com
 +.live-video-log16-normal-useast1a.tiktokv.com
 +.live-video-log16-normal-useast2a.tiktokv.com
@@ -172775,7 +172780,6 @@
 +.mon-phx.tiktokv.com
 +.mon-ru.tiktokv.com
 +.mon-sg.tiktokv.com
-+.mon-useast2a.tiktokv.com
 +.mon-va.tiktokv.com
 +.mon.tiktokv.com
 +.mon.us.tiktokv.com
@@ -185903,7 +185907,6 @@
 +.ru-ctdbonrt-stsdk.vivoglobal.com
 +.ru-ctdbort-stsdk.vivoglobal.com
 +.ru-ctdbpnrt-stsdk.vivoglobal.com
-+.ru-ctdbprt-stsdk.vivoglobal.com
 +.ru-err-up.vivoglobal.com
 +.ru-exstsdk.vivoglobal.com
 +.ru-monitor-stsdk.vivoglobal.com
