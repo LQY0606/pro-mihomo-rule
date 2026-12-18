@@ -922,7 +922,6 @@
 +.23l1b.cn
 +.m.23txt.com
 +.report.23video.com
-+.net.24-ads.com
 +.secure.24-astute.com
 +.secure.24-information-acute.com
 +.24-sportnews.com
@@ -3928,7 +3927,6 @@
 +.smetrics.active.com
 +.ablink.mail.activearcade.ai
 +.metrics.activecommunities.com
-+.smetrics.activecommunities.com
 +.activeconversion.com
 +.activedancer.com
 +.smetrics.activeendurance.com
@@ -13896,7 +13894,7 @@
 +.smetrics.buffalotracedistillery.com
 +.buffaloviolet.com
 +.buffetaccommodating.com
-+.buffooncountabletreble.com
++.buffooncoun
 +.bufvrxymutjwx.online
 +.dhsjpz.bugaboo.com
 +.bugalaeddied.com
@@ -53748,6 +53746,7 @@
 +.ndvnojnevxe.com
 +.ndzalftlixlln.site
 +.ndzorzxbsmyld.website
++.ne
 +.neads.delivery
 +.neaevwledp.com
 +.neandallthemis.org
@@ -70346,6 +70345,7 @@
 +.rs.smc.tf
 +.smcouxfjydhwz.site
 +.smenqskfmpfxnb.bid
++.smetrics.activecommu
 +.smfunerbhfgpi.site
 +.smgru.net
 +.smhrkykaujlhe.site
@@ -73830,8 +73830,6 @@
 +.baichuan-sdk.taobao.com
 +.bcfeedback.taobao.com
 +.c-adash.m.taobao.com
-+.click.mz.simba.taobao.com
-+.click.tz.simba.taobao.com
 +.detail.taobao.com
 +.dsp.simba.taobao.com
 +.fav.simba.taobao.com
@@ -73844,7 +73842,6 @@
 +.ip.taobao.com
 +.m-adash.m.taobao.com
 +.m.simba.taobao.com
-+.mclick.simba.taobao.com
 +.nbsdk-baichuan.taobao.com
 +.openjmacs.m.taobao.com
 +.pindao.huoban.taobao.com
