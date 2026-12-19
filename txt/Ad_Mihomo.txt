@@ -82793,8 +82793,6 @@
 +.api-id.game.heytapmobile.com
 +.api-id.play.heytapmobile.com
 +.api-id.theme.heytapmobile.com
-+.bdapi-ads-in.heytapmobile.com
-+.bdapi-ads-sg.heytapmobile.com
 +.browser-api-au.heytapmobile.com
 +.browser-api-br.heytapmobile.com
 +.browser-api-fr.heytapmobile.com
@@ -84622,7 +84620,8 @@
 +.marketing.homeofpurdue.com
 +.aldlstore.homeofpure.shop
 +.track.homeoguru.com
-+.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
++.js.monitor.azure.com.homeonair.net
++.measure.office.com.homeonair.net
 +.measure.office.net.homeonair.net
 +.homeorento.com
 +.trk.homeownersavesbig.com
@@ -113814,6 +113813,7 @@
 +.target.microchip.com
 +.microcomputernonssparallels.info
 +.ebis.microdiet.promo
++.measure.office.net.wifi.microdoc.com
 +.app.online.microfocus.com
 +.eloqua.microfocus.com
 +.microfog.me
@@ -173242,7 +173242,6 @@
 +.analytics16-normal-alisg.tiktok.com
 +.analytics16-normal.tiktok.com
 +.business-api.tiktok.com
-+.location-i18n.tiktok.com
 +.location.tiktok.com
 +.mcs-i18n.tiktok.com
 +.mcs-sg.tiktok.com
