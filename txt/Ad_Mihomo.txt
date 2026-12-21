@@ -42975,7 +42975,7 @@
 +.colhanygoyohp.space
 +.matomo.colibrilearning.xyz
 +.dev.supplyanddemandbook.colibritrader.com
-+.colibriv
++.colibrivols.cfd
 +.colicsbefile.com
 +.c.coliene.com
 +.colimaunmoral.cyou
@@ -67109,7 +67109,6 @@
 +.filatorsibbyclanged.cfd
 +.fildneuusuxzbz.com
 +.file-file-host4.com
-+.file-intlubcopilot.com
 +.file-share365.com
 +.file-shares.com
 +.file-subiz.com
@@ -75269,6 +75268,7 @@
 +.githubassets.net
 +.telemetry.business.githubcopilot.com
 +.telemetry.enterprise.githubcopilot.com
++.telemetry.individual.githubcopilot.com
 +.githubstarboost.com
 +.copilot-telemetry-service.githubusercontent.com
 +.copilot-telemetry.githubusercontent.com
@@ -79263,7 +79263,6 @@
 +.gtlinfrastructurelimited.com
 +.gtlmblpvpirgj.site
 +.gtg.gtm-sandbox.org
-+.gtm.jos
 +.sst.gtmetrix.com
 +.gtmjs.com
 +.collect.gtmjutawan188.com
@@ -82931,7 +82930,6 @@
 +.mdp-appconf-vn.heytapdl.com
 +.mdp-appconf-ye.heytapdl.com
 +.mdp-appconf-za.heytapdl.com
-+.subido-server.glalarmes.c-push.heytapdl.com
 +.appconf.heytapdownload.com
 +.adsfs-sdkconfig.heytapimage.com
 +.adsfs.heytapimage.com
@@ -83868,10 +83866,10 @@
 +.hinovpcxfqpic.site
 +.service.hintavahti.net
 +.hintbreakfastrather.com
-+.xml-eu.hintcore-grid.i
 +.tq-eu.hintcore-grid.info
 +.tq.hintcore-grid.info
 +.xml-eu-v4.hintcore-grid.info
++.xml-eu.hintcore-grid.info
 +.xml-v4.hintcore-grid.info
 +.xml.hintcore-grid.info
 +.plausible.hinterland.camp
@@ -90056,7 +90054,6 @@
 +.event-tracker.inditex.com
 +.individclerkly.click
 +.individuad.net
-+.telemetry.individual.gith
 +.individualproductiontopless.com
 +.link.individuology.com
 +.indiv.indivmedia.com
@@ -96084,6 +96081,7 @@
 +.ads.jossip.com
 +.smmkf.jostens.com
 +.jostledppjetons.info
++.gtm.josuealves.com
 +.gtm.jotacollective.com
 +.gtm.jotafiuza.com
 +.jotanngycjvxw.online
@@ -139190,6 +139188,7 @@
 +.innovation.prestonpalace.eu
 +.gtm.prestopreneur.com
 +.prestoris.com
++.presumeimpending.com
 +.presumewallslick.com
 +.presvbvcqvttk.site
 +.seniorliving.presvillagenorth.org
