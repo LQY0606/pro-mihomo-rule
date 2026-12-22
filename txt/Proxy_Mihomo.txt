@@ -161,7 +161,6 @@
 +.1password.co
 +.1password.com
 +.1password.community
-+.1password.drift.click
 +.1passwordservices.com
 +.1passwordusercontent.com
 +.1point3acres.com
@@ -1341,6 +1340,7 @@
 +.ampproject.org
 +.ams.org
 +.ams02.space
++.amschool.net
 +.amsterdam
 +.amsterdamhotescort.com
 +.amsterdamluxescort.com
@@ -1685,6 +1685,7 @@
 +.applescreensavers.com
 +.applescript.info
 +.appleshare.info
++.applesjp
 +.applestor.com
 +.applestore.cc
 +.applestore.com
@@ -6440,6 +6441,7 @@
 +.embase.com
 +.embed-cdn.com
 +.embedly.com
++.ember.com
 +.ember3dp.com
 +.emberprinter.com
 +.embl.org
@@ -19915,6 +19917,7 @@
 +.tytporno.online
 +.tz
 +.u15.info
++.u1password.drift.click
 +.u3c3.com
 +.u9a9.cc
 +.u9a9.com
@@ -20613,6 +20616,7 @@
 +.vodka
 +.voicettank.org
 +.vokevr.com
++.volna.top
 +.volvo
 +.volvo.com
 +.volvobrandshop.com
@@ -21256,7 +21260,7 @@
 +.worldsex.com
 +.worldsfastestgamer.net
 +.worldvpn.net
-+.wotblitz.com
++.wotblitcgvipss.com
 +.wow-life.net
 +.wow.com
 +.wowgirls.com
@@ -22144,6 +22148,7 @@
 +.yodobashi
 +.yogalayout.com
 +.yogichen.org
++.yogichen.org000webhost.com
 +.yogify.com
 +.yokohama
 +.yolasite.com
