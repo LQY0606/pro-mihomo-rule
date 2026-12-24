@@ -4497,7 +4497,6 @@
 +.cian.site
 +.cici.com
 +.ciciai.com
-+.ciciaic+.aaa
 +.ciciaicdn.com
 +.ciciq.net
 +.cienen.com
@@ -5749,7 +5748,6 @@
 +.dmm.com
 +.dmmapis.com
 +.dmmrex.com
-+.dn.com
 +.dnaav.com
 +.dnaindia.com
 +.dndbeyond.com
@@ -10134,6 +10132,7 @@
 +.hyprsense.com
 +.hyundai
 +.hzmn.net
++.i+.aaa
 +.i-123-hp.com
 +.i-book.com
 +.i-book.net
@@ -14500,6 +14499,7 @@
 +.ntdtv.org
 +.ntdtvla.com
 +.ntdvn.com
++.nterracial-sites.com
 +.nthlink.com
 +.ntl.fyi
 +.ntp.ripe.net
