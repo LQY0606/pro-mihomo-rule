@@ -1936,7 +1936,7 @@
 +.557ma7bd9.com
 +.558158.xyz
 +.559gp.com
-+.55eebe8585.com
++.55eebe85
 +.win.down.55kantu.com
 +.55labs.com
 +.55nw8b63i.com
@@ -3942,7 +3942,6 @@
 +.smetrics.actemrahcp.com
 +.smetrics.actemrainfo.com
 +.actglimpse.com
-+.cueohf.actieforum.com
 +.ms.actingidekex.cn
 +.actingproductive.com
 +.actingturk.com
@@ -21518,6 +21517,7 @@
 +.cueaozvqsakbnv.com
 +.cuegfjlcarbdq.online
 +.cuelinks.com
++.cueohf.actieforu
 +.utiq.cuerpomente.com
 +.cuescucnipxdt.online
 +.baton.cuetv.online
@@ -66772,7 +66772,7 @@
 +.rgmhrvwugwlnd.website
 +.rgmvmefmboorn.site
 +.rgndtzozowltig.com
-+.rgoydbrjeairi.site
++.rgoydbrjeai
 +.ci42.rgp.com
 +.rgptquqzyktxd.site
 +.rgqneyzmihvdg.space
