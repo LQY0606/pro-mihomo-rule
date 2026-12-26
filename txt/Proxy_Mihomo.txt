@@ -1800,7 +1800,6 @@
 +.artstor.org
 +.artstorm.com
 +.artsy.net
-+.arut-tibetain.org
 +.arweave.org
 +.arxiv.org
 +.as
@@ -2285,7 +2284,6 @@
 +.azure-test.net
 +.azure.com
 +.azure.net
-+.azurecomcdn.nekepard.com
 +.azurecomcdn.net
 +.azurecomm.net
 +.azurecosmos.net
@@ -2549,7 +2547,6 @@
 +.beats-by-dre-australia.com
 +.beats-bydrdre.net
 +.beats-bydre-mall.com
-+.beats-bydre-mall.comt
 +.beats-bydrecheapsale.com
 +.beats-bydreoutletonline.com
 +.beats-bydreoutletsale.com
@@ -3215,7 +3212,6 @@
 +.blogdns.org
 +.blogebay.com
 +.blogger.com
-+.bloggrowup..vica.info
 +.bloggrowup.com
 +.blogjav.net
 +.bloglines.com
@@ -10632,7 +10628,6 @@
 +.instastyle.tv
 +.instawank.com
 +.instgram.com
-+.instit000webhost.com
 +.institut-tibetain.org
 +.instituteofwar.org
 +.instructables.com
@@ -11769,7 +11764,6 @@
 +.kzeng.info
 +.l-0005.dc-msedge.net
 +.l-msedge.net
-+.l.com
 +.la
 +.la-forum.org
 +.labiennale.org
@@ -18911,7 +18905,6 @@
 +.tehnodom.com
 +.tehrantimes.com
 +.teinon.net
-+.tel.watch
 +.telebay.com
 +.telecomspace.com
 +.telega.info
@@ -20357,6 +20350,7 @@
 +.viber.co
 +.viber.com
 +.viber.me
++.vica.info
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
@@ -22156,7 +22150,6 @@
 +.yodobashi
 +.yogalayout.com
 +.yogichen.org
-+.yogichen.orgcom
 +.yogify.com
 +.yokohama
 +.yolasite.com
