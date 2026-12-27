@@ -4866,6 +4866,7 @@
 +.adsmogo
 +.adsmoloco.com
 +.adsnative.com
++.adsntic4d.com
 +.adsoftware.top
 +.adsolutely.com
 +.adsolutions.com
@@ -7069,16 +7070,16 @@
 +.unagi-na.amazon.com
 +.unagi.amazon.com
 +.vaes.amazon-adsystem.amazon.com
-+.adserver.pubtech.amazon.dev
 +.adskit.juno.alexa.amazon.dev
 +.advertising.amazon.dev
++.autovista-se.auterver.pubtech.amazon.dev
++.awrgykbzmzmjz.onlus-east-1.iris.apx.amazon.dev
 +.bugs.firebat.prime-video.amazon.dev
 +.events.app-performance.music.amazon.dev
 +.global.prod.telemetry.taskei.amazon.dev
 +.metrics.eu-central-1.iris.apx.amazon.dev
 +.metrics.eu-south-2.iris.apx.amazon.dev
 +.metrics.eu-west-1.iris.apx.amazon.dev
-+.metrics.us-east-1.iris.apx.amazon.dev
 +.metrics.us-west-2.iris.apx.amazon.dev
 +.sonar.prime-video.amazon.dev
 +.trace.app-performance.music.amazon.dev
@@ -9088,7 +9089,6 @@
 +.authcaptcha.com
 +.authedmine.com
 +.authedmine.eu
-+.info.authentic4d.com
 +.authorinsights.com
 +.authoritativegrandchildpause.com
 +.authoritativepaulbasic.com
@@ -9155,7 +9155,6 @@
 +.smetrics.autotrader.com
 +.autovista-fi.autovistagroup.com
 +.autovista-fr.autovistagroup.com
-+.autovista-se.autovistagroup.com
 +.autovistaintelligence.autovistagroup.com
 +.eurotax-at.autovistagroup.com
 +.eurotax-be.autovistagroup.com
@@ -9455,7 +9454,6 @@
 +.awptlpu.com
 +.awqmgvpbarmhyw.com
 +.ms.awqsaged.cn
-+.awrgykbzmzmjz.online
 +.sinfo.awrostamani.com
 +.awrwwedcoeeyq.site
 +.awryau.com
@@ -12275,7 +12273,7 @@
 +.inside.bitcomet.com
 +.starget.bitdefender.com
 +.stats.bitdefender.com
-+.biteanxiously.com
++.biteanxi
 +.bitesized-king.com
 +.click.bitesquad.com
 +.biteti.com
@@ -30540,7 +30538,6 @@
 +.mgptul.finson.com
 +.now.fintechfutures.com
 +.trk.fintechfutures.com
-+.mail.finwellgroup.com
 +.i-insurance.finzfin.com
 +.fiorewonyhade.online
 +.e.fipipo.cn
@@ -40836,6 +40833,7 @@
 +.marketing.influitive.com
 +.marketing.influxdb.com
 +.tr.info-btob-leaders.com
++.info.authe
 +.ayc0zsm69431gfebd.info.com
 +.infoanalysts.com
 +.eloqua.infobip.com
@@ -50024,6 +50022,7 @@
 +.sanalytics.mail-corp.com
 +.images.mail-fellowesbrands.com
 +.mail-spinner.com
++.mail.fin
 +.tr.mailatia.com
 +.mailboxboynutrition.com
 +.sats.mailbrew.com
@@ -59396,6 +59395,7 @@
 +.learn.oviahealth.com
 +.tracking.ent.oviahealth.com
 +.oviihhegivcrq.online
++.metrics.ovistagroup.com
 +.ovisvinyls.com
 +.ovklmkubddqmi.com
 +.app.ovloop.com
