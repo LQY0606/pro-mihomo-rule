@@ -27843,7 +27843,6 @@
 +.api.bitdrift.io
 +.api.lyft.bitdrift.io
 +.bite-life.com
-+.biteanxi
 +.biteanxiously.com
 +.bitemores.com
 +.sst.biteofseattle.com
@@ -32056,7 +32055,6 @@
 +.best.bsbazarbd.com
 +.bsbhmvllsgmnd.online
 +.analyticsapi.bsbportal.com
-+.bsbrcdna.c
 +.bsbrcdna.com
 +.bsccdn.net
 +.sdk.appadhoc.com.bsclink.cn
@@ -190451,7 +190449,6 @@
 +.km.w2realestate.com
 +.e.w2xj4.cn
 +.m.w2xj4.cn
-+.w3.aktionaer
 +.server.w3asolution.com
 +.w3brasil.com
 +.w3counter.com
