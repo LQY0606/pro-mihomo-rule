@@ -30879,7 +30879,6 @@
 +.filasofighit.com
 +.filasseplewgh.click
 +.fildneuusuxzbz.com
-+.file-intl
 +.file3size.com
 +.static.filecr.com
 +.ih1.fileforums.com
@@ -37573,6 +37572,7 @@
 +.appconf-sgp.heytapdl.com
 +.conf-in-dc.heytapdl.com
 +.conf-sg-dc.heytapdl.com
++.file-intl-push.heytapdl.com
 +.mdp-appconf-ae.heytapdl.com
 +.mdp-appconf-af.heytapdl.com
 +.mdp-appconf-apc.heytapdl.com
@@ -37670,7 +37670,6 @@
 +.mdp-appconf-vn.heytapdl.com
 +.mdp-appconf-ye.heytapdl.com
 +.mdp-appconf-za.heytapdl.com
-+.pgtus1-powerpoint-telemetry-vip.off-push.heytapdl.com
 +.appconf.heytapdownload.com
 +.adsfs-sdkconfig.heytapimage.com
 +.adsfs.heytapimage.com
@@ -37943,6 +37942,7 @@
 +.opay.heytapmobile.com
 +.push-dc-us.heytapmobile.com
 +.push.heytapmobile.com
++.sc.heytapmobile.com
 +.slb-apisnd-in.heytapmobile.com
 +.sms-ads-in.heytapmobile.com
 +.sms-ads-ru.heytapmobile.com
@@ -49113,6 +49113,7 @@
 +.pgteu5-word-telemetry-vip.officeapps.live.com
 +.pgtsg1-powerpoint-telemetry-vip.officeapps.live.com
 +.pgtus1-excel-telemetry-vip.officeapps.live.com
++.pgtus1-powerpoint-telemetry-vip.officeapps.live.com
 +.pgtus1-word-telemetry-vip.officeapps.live.com
 +.pgtus2-excel-telemetry-vip.officeapps.live.com
 +.pgtus2-powerpoint-telemetry-vip.officeapps.live.com
@@ -49136,7 +49137,6 @@
 +.ppc-word-telemetry.officeapps.live.com
 +.presence.teams.live.com
 +.rad.live.com
-+.sc.hiceapps.live.com
 +.sgtus1-excel-telemetry-vip.officeapps.live.com
 +.sgtus1-powerpoint-telemetry-vip.officeapps.live.com
 +.sgtus1-word-telemetry-vip.officeapps.live.com
