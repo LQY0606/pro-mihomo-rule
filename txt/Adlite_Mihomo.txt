@@ -7195,7 +7195,6 @@
 +.vq-test-us-east-1.amazon-adsystem.com
 +.vq-us-east-1.amazon-adsystem.com
 +.vq-us-west-2.amazon-adsystem.com
-+.wms-eu.amazon-adsystem.com
 +.wms-fe.amazon-adsystem.com
 +.wms-in.amazon-adsystem.com
 +.wms-na.amazon-adsystem.com
@@ -7984,6 +7983,7 @@
 +.aoxsrfvveeota.online
 +.aoyptpffgxcjy.website
 +.aoyzivvtxwzev.online
++.ap
 +.oascentral.hosted.ap.org
 +.capture-api.ap3prod.com
 +.stats.apachecorp.com
@@ -8229,7 +8229,6 @@
 +.appocalypsis.com
 +.cpm.appocean.media
 +.api.appodeal.com
-+.appodealx.com
 +.appoineditardwide.com
 +.appointeeivyspongy.com
 +.appollo-plus.com
@@ -26096,12 +26095,12 @@
 +.rlovoa.duckcamp.com
 +.aasdfvgdafb.duckdns.org
 +.elwqelwqele.duckdns.org
-+.mparivahan-chal1an.duckdns.org
 +.mparivahanchallan0001.duckdns.org
 +.mpariwahan.duckdns.org
 +.nextgenmparivahan26.duckdns.org
 +.shemale.duckdns.org
 +.tiwanlinm.duckdns.org
++.wms-eu.amazon-adsystem.coparivahan-chal1an.duckdns.org
 +.ptr.duckier.com
 +.duckshelf.com
 +.duckswillsmoochyou.com
@@ -50565,6 +50564,7 @@
 +.lzyusxkonmkdp.website
 +.03.lzzncm.com
 +.04.lzzncm.com
++.m
 +.marketing.m-m.net
 +.m-parivahannxtgen.org
 +.m-pathy.com
@@ -87919,7 +87919,7 @@
 +.wildpetalfarm.com
 +.rest.wildstar-online.com
 +.analytics.wildtangent.com
-+.wildwoodavenue.com
++.wildwooda
 +.wilecrrlefaxq.space
 +.images.news.wiley.com
 +.images.publishing.wiley.com
